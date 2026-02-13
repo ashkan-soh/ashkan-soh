@@ -1,16 +1,29 @@
-## Hi there 👋
+# Ashkan Sohrevardi
+![PHP](https://img.shields.io/badge/PHP-8.x-777BB4?style=flat&logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-Developer-21759B?style=flat&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-Plugin-96588A?style=flat&logo=woocommerce&logoColor=white)
 
-<!--
-**ashkan-soh/ashkan-soh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+WordPress Plugin Developer  
+Building secure, optimized, and production-ready solutions for real-world and local business needs.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Current Project
+
+**WSOM – Woo Snappay Orders Manager**  
+Admin reporting plugin for WooCommerce (Snappay payments)  
+Hardened • Structured • Production-ready
+
+---
+
+## 🛠 Stack
+
+PHP (OOP) • WordPress • WooCommerce • JavaScript
+
+---
+
+
+توسعه راهکارهای وردپرس امن، بهینه و آماده استفاده در محیط واقعی برای نیازهای کسب‌وکارهای بومی
+
+**پروژه فعلی:**  
+WSOM – افزونه مدیریت اقساط اسنپ‌پی ووکامرس
