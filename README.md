@@ -11,7 +11,7 @@ Building secure, optimized, and production-ready solutions for real-world and lo
 ## 🚀 Current Project
 
 **WSOM – Woo Snappay Orders Manager**  
-Admin reporting plugin for WooCommerce (Snappay payments)  
+Advanced Admin reporting plugin for WooCommerce (Snappay gateway payments)  
 Hardened • Structured • Production-ready
 
 ---
@@ -23,7 +23,7 @@ PHP (OOP) • WordPress • WooCommerce • JavaScript
 ---
 
 
-توسعه راهکارهای وردپرس امن، بهینه و آماده استفاده در محیط واقعی برای نیازهای کسب‌وکارهای بومی
+توسعه راهکارهای وردپرس امن، بهینه و آماده استفاده در محیط واقعی برای نیازهای کسب‌وکارهای آنلاین
 
 **پروژه فعلی:**  
 WSOM – افزونه مدیریت اقساط اسنپ‌پی ووکامرس
