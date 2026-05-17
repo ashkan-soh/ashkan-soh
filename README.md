@@ -10,8 +10,8 @@ Building secure, optimized, and production-ready solutions for real-world and lo
 
 ## 🚀 Current Project
 
-**Snappay Orders Manager (Free/Premium)**  
-- _Advanced Admin reporting plugin for WooCommerce (Snappay gateway payments)_     
+**Ash-Plug SnapPay Installments Management (Free/Premium)**  
+- _Advanced Admin reporting wordpress plugin for WooCommerce (Snappay gateway payments)_     
 - _Hardened • Structured • Production-ready_
 
 ---
@@ -26,4 +26,4 @@ PHP (OOP) • WordPress • WooCommerce • JavaScript
 ## توسعه ابزارهای امن، بهینه و آماده استفاده برای وردپرس براساس نیاز کسب‌وکارهای آنلاین
 
 **پروژه‌ها**  
-- افزونه مدیریت پرداخت‌ها و اقساط اسنپ‌پی اش‌پلاگ | Ash-Plug Plugin
+- افزونه مدیریت اقساط اسنپ‌پی اش‌پلاگ
