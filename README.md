@@ -11,7 +11,7 @@ Building secure, optimized, and production-ready solutions for real-world and lo
 ## 🚀 Current Project
 
 **Ash-Plug SnapPay Installments Management (Free/Premium)**  
-- _Advanced Admin reporting wordpress plugin for WooCommerce (Snappay gateway payments)_     
+- _Advanced Admin reporting plugin for WooCommerce (Snappay gateway payments)_     
 - _Hardened • Structured • Production-ready_
 
 ---
